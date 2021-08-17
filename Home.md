@@ -1,8 +1,12 @@
 Welcome to the My Favorite Run wiki!
 
-## file structure
+## File Structure
  - /
     - assets/
+    - redux/
+        - store.js
+        - map.js
+        - user.js
     - screens/
         - screenName/ (for example: Map/ or Profile/)
             - index.js
@@ -12,3 +16,8 @@ Welcome to the My Favorite Run wiki!
     - App.js
     - app.json
     - firebase.js
+
+### /assets/
+This is basically where icons and images are stored
+
+### /redux/
